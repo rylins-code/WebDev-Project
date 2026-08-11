@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Résumé of Rylin Sewalson — Marketing student and licensed cosmetologist." />
+        <meta name="author" content="Rylin Sewalson" />
+        <title>Rylin Sewalson — Résumé</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            /* Resume-specific additions layered on top of the Grayscale theme */
+            .resume-card {
+                background: #fff;
+                border: 0;
+                border-left: 0.3rem solid #64a19d;
+                border-radius: 0.2rem;
+                padding: 2rem 2.25rem;
+                margin-bottom: 1.75rem;
+                box-shadow: 0 0.25rem 1rem rgba(0,0,0,0.06);
+            }
+            .resume-card:last-child { margin-bottom: 0; }
+            .resume-card .entry-head {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                align-items: baseline;
+                gap: 0.25rem 1rem;
+            }
+            .resume-card .entry-role {
+                font-family: "Varela Round", sans-serif;
+                font-size: 1.1rem;
+                font-weight: 700;
+            }
+            .resume-card .entry-dates {
+                font-size: 0.82rem;
+                text-transform: uppercase;
+                letter-spacing: 0.08em;
+                color: #64a19d;
+                font-weight: 700;
+                white-space: nowrap;
+            }
+            .resume-card .entry-sub {
+                font-size: 0.92rem;
+                color: #777;
+                margin-bottom: 0.9rem;
+                font-weight: 600;
+            }
+            .resume-card ul { margin-bottom: 0; padding-left: 1.1rem; }
+            .resume-card li { margin-bottom: 0.35rem; color: #444; }
+            .current-badge {
+                display: inline-block;
+                font-size: 0.65rem;
+                letter-spacing: 0.08em;
+                text-transform: uppercase;
+                color: #fff;
+                background: #64a19d;
+                border-radius: 20px;
+                padding: 0.15rem 0.6rem;
+                margin-left: 0.6rem;
+                vertical-align: middle;
+            }
+            .edu-stat {
+                display: inline-block;
+                margin-top: 1rem;
+                font-family: "Varela Round", sans-serif;
+            }
+            .edu-stat .num { font-size: 1.6rem; color: #64a19d; font-weight: 700; }
+            .edu-stat .cap { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: #888; display: block; }
+            .skill-pill {
+                display: inline-block;
+                background: rgba(255,255,255,0.08);
+                border: 1px solid rgba(255,255,255,0.25);
+                color: #fff;
+                border-radius: 30px;
+                padding: 0.55rem 1.3rem;
+                margin: 0.35rem;
+                font-size: 0.92rem;
+            }
+            .about-photo-wrap {
+                width: 170px;
+                height: 170px;
+                margin: 0 auto 2rem;
+                position: relative;
+            }
+            .about-photo {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 4px solid rgba(255,255,255,0.15);
+                display: block;
+            }
+            .about-photo-fallback {
+                display: none;
+                width: 100%;
+                height: 100%;
+                border-radius: 50%;
+                background: #64a19d;
+                color: #fff;
+                align-items: center;
+                justify-content: center;
+                font-family: "Varela Round", sans-serif;
+                font-size: 2.75rem;
+                border: 4px solid rgba(255,255,255,0.15);
+            }
+            .hero-name {
+                font-size: 1.9rem !important;
+                line-height: 1.9rem !important;
+            }
+            @media (min-width: 768px) {
+                .hero-name {
+                    font-size: 3rem !important;
+                    line-height: 3rem !important;
+                }
+            }
+            @media (min-width: 992px) {
+                .hero-name {
+                    font-size: 4.5rem !important;
+                    line-height: 4.5rem !important;
+                }
+            }
+        </style>
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+            <div class="container px-4 px-lg-5">
+                <a class="navbar-brand" href="#page-top">Rylin Sewalson</a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+        <header class="masthead">
+            <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
+                <div class="d-flex justify-content-center">
+                    <div class="text-center">
+                        <div class="about-photo-wrap">
+                            <img src="assets/img/IMG_0972.JPG" alt="Rylin Sewalson" class="about-photo" onerror="this.style.display='none'; document.getElementById('aboutPhotoFallback').style.display='flex';" />
+                            <div id="aboutPhotoFallback" class="about-photo-fallback">RS</div>
+                        </div>
+                        <h1 class="mx-auto my-0 text-uppercase hero-name">Rylin Sewalson</h1>
+                        <h2 class="text-white-50 mx-auto mt-2 mb-5">Marketing Student &amp; Licensed Cosmetologist</h2>
+                        <a class="btn btn-primary" href="#about">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- About-->
+        <section class="about-section text-center" id="about">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 class="text-white mb-4">About</h2>
+                        <p class="text-white-50">
+                            I'm a marketing student at Brigham Young University with a licensed cosmetology background and hands-on experience in
+                            client service, retail, and hospitality. Along the way I've led social media initiatives that reached over 100,000 people,
+                            and I bring that same mix of people skills, organization, and creative content strategy to everything I do.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Education-->
+        <section class="projects-section bg-light" id="education">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center mb-4">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="mb-0">Education</h2>
+                    </div>
+                </div>
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="resume-card">
+                            <div class="entry-head">
+                                <span class="entry-role">Brigham Young University</span>
+                                <span class="entry-dates">Expected April 2029</span>
+                            </div>
+                            <div class="entry-sub">Bachelor of Business, Emphasis in Marketing — Provo, UT</div>
+                            <div class="edu-stat">
+                                <span class="cap">GPA</span>
+                                <span class="num">4.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Experience-->
+        <section class="projects-section" id="experience">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center mb-4">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="mb-0">Experience</h2>
+                    </div>
+                </div>
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-8">
+
+                        <div class="resume-card">
+                            <div class="entry-head">
+                                <span class="entry-role">Store Assistant <span class="current-badge">Current</span></span>
+                                <span class="entry-dates">April 2026 – Present</span>
+                            </div>
+                            <div class="entry-sub">Salon Service Pro · Provo, UT</div>
+                            <ul>
+                                <li>Assist customers on the sales floor with product selection and beauty/salon supply questions</li>
+                                <li>Operate the register and process transactions accurately and efficiently</li>
+                                <li>Stock, organize, and merchandise product displays to keep the store presentable</li>
+                                <li>Apply product knowledge to make informed recommendations and build customer trust</li>
+                            </ul>
+                        </div>
+
+                        <div class="resume-card">
+                            <div class="entry-head">
+                                <span class="entry-role">Hair Stylist</span>
+                                <span class="entry-dates">July 2023 – April 2024</span>
+                            </div>
+                            <div class="entry-sub">Gem Salon · Lancaster, CA</div>
+                            <ul>
+                                <li>Performed cutting, coloring, styling, and relaxing services for men and women</li>
+                                <li>Served 7+ clients a day while maintaining consistent customer flow</li>
+                                <li>Managed appointments, payments, and client consultations to build and maintain a loyal client base</li>
+                                <li>Followed strict sanitation and safety protocols, keeping the work area organized and prepared</li>
+                            </ul>
+                        </div>
+
+                        <div class="resume-card">
+                            <div class="entry-head">
+                                <span class="entry-role">Assistant</span>
+                                <span class="entry-dates">July 2023 – April 2024</span>
+                            </div>
+                            <div class="entry-sub">Gem Salon · Lancaster, CA</div>
+                            <ul>
+                                <li>Scheduled appointments and maintained organized client records</li>
+                                <li>Supported salon operations by following detailed instructions and assisting stylists</li>
+                                <li>Built client relationships through effective communication and professionalism</li>
+                            </ul>
+                        </div>
+
+                        <div class="resume-card">
+                            <div class="entry-head">
+                                <span class="entry-role">Hostess</span>
+                                <span class="entry-dates">May 2023 – May 2024</span>
+                            </div>
+                            <div class="entry-sub">Complexity Wine Lounge · Lancaster, CA</div>
+                            <ul>
+                                <li>Managed reservations, seating, and guest flow to enhance the customer experience</li>
+                                <li>Provided attentive service through clear and friendly communication</li>
+                                <li>Utilized reservation systems and basic technology tools</li>
+                            </ul>
+                        </div>
+
+                        <div class="resume-card">
+                            <div class="entry-head">
+                                <span class="entry-role">Missionary <span class="current-badge" style="background:#8a8a8a;">Volunteer</span></span>
+                                <span class="entry-dates">July 2024 – February 2026</span>
+                            </div>
+                            <div class="entry-sub">The Church of Jesus Christ of Latter-day Saints · Lubbock, TX</div>
+                            <ul>
+                                <li>Led social media initiatives and trained others on outreach strategies</li>
+                                <li>Created and scheduled video and photo content for a social media page reaching 100,000+ people</li>
+                                <li>Delivered presentations and led training sessions for groups of varying sizes</li>
+                                <li>Developed strong communication and relationship-building skills</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skills-->
+        <section class="contact-section bg-black" id="skills">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="text-white mb-4">Skills &amp; Certifications</h2>
+                        <div>
+                            <span class="skill-pill">Licensed Cosmetologist (State of Utah)</span>
+                            <span class="skill-pill">Customer Service</span>
+                            <span class="skill-pill">Social Media Content Creation</span>
+                            <span class="skill-pill">Marketing Strategy</span>
+                            <span class="skill-pill">Client Relations</span>
+                            <span class="skill-pill">Fast-Paced Adaptability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer-->
+        <footer class="footer bg-black small text-center text-white-50"><div class="container px-4 px-lg-5">&copy; 2026 Rylin Sewalson</div></footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+    </body>
+</html>

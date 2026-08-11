@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rylin &mdash; Hair &amp; Nail Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HERO ============ -->
+  <div class="hero">
+    <div class="hero-overlay"></div>
+    <nav class="hero-nav">
+      <span class="brand-mark">RylinBeauty</span>
+      <div class="nav-links">
+        <a href="resume/index.html">Resume</a>
+        <a href="snake.html/snake.html">Snake Game</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#tutorial">Tutorial</a>
+        <a href="#booking">Book Now</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">Hair &amp; Nail Studio</p>
+      <h1>Get Pretty!<br>Get pampered with the two best things in one place.</h1>
+      <p class="hero-sub">A page I built about something I genuinely love &mdash;</p>
+      <a href="#booking" class="cta-link">Reserve a chair &darr;</a>
+    </div>
+  </div>
+
+  <!-- swatch divider: signature element, styled like a row of polish dots -->
+  <div class="swatch-divider" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- ============ SERVICES ============ -->
+  <div class="section services" id="services">
+    <div class="services-intro">
+      <p class="eyebrow">The Menu</p>
+      <h2>Serving you.</h2>
+      <p>Below is the full service list &mdash; hair first, then nails &mdash;</p>
+    </div>
+
+    <div class="services-list">
+      <!-- Ordered list of categories, each containing an unordered list of specific services -->
+      <ol class="category-list">
+        <li>
+          <h3>Hair</h3>
+          <ul class="service-items">
+            <li><span>Cut &amp; Style</span><span class="price">$65</span></li>
+            <li><span>Color &amp; Gloss</span><span class="price">$120</span></li>
+            <li><span>Balayage</span><span class="price">$185</span></li>
+            <li><span>Blowout</span><span class="price">$45</span></li>
+          </ul>
+        </li>
+        <li>
+          <h3>Nails</h3>
+          <ul class="service-items">
+            <li><span>Classic Manicure</span><span class="price">$35</span></li>
+            <li><span>Gel Manicure</span><span class="price">$50</span></li>
+            <li><span>Spa Pedicure</span><span class="price">$60</span></li>
+            <li><span>Hand-Painted Nail Art</span><span class="price">$25+</span></li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- ============ GALLERY ============ -->
+    <div class="section gallery" id="gallery">
+    <div class="gallery-image">
+      <img src="images/higlights-detail.jpg" alt="Freshly higlighted, toned, and cut hair">
+    </div>
+    <div class="gallery-text">
+      <p class="eyebrow">From the Studio</p>
+      <h2>Small details, on purpose</h2>
+      <p>I'm drawn to this hobby because of how much craft lives in the small stuff &mdash; the exact angle of a cuticle push, the sheen of a good top coat, the way a blowout falls just right. This page is my attempt to put a little of that care into HTML and CSS instead of polish and shears.</p>
+    </div>
+  </div>
+
+  <div class="swatch-divider" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- ============ Tutorial ============ -->
+  <div class="section tutorial" id="tutorial">
+    <p class="eyebrow">Worth Watching</p>
+    <h2>Hairstyle Inspiration</h2>
+    <p class="tutorial-caption"> Hairstyle inspo to use after the salon! </p>
+    <div class="video-frame">
+     <iframe width="560" height="315" src="https://www.youtube.com/embed/8ugh478Yq5M?si=hEUrW_5fG202wIsE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- ============ TABLEAU  ============ -->
+  <div class="section data-detour" id="data">
+  <p class="eyebrow">By the Numbers</p>
+  <h2>A peek at the industry</h2>
+  <p>A live look at hair salon statistics &mdash; built in Tableau, not by me, but too good not to share. Feel free to click around.</p>
+  <div class="tableau-frame">
+    <tableau-viz
+      id="tableauViz"
+      src="https://public.tableau.com/views/HairSalonStatistics/Dashboard1"
+      toolbar="bottom"
+      hide-tabs>
+    </tableau-viz>
+  </div>
+</div>
+
+  <!-- ============ BOOKING ============ -->
+  <div class="section booking" id="booking">
+    <div class="booking-card">
+      <p class="eyebrow">Ready When You Are</p>
+      <h2>Book an appointment</h2>
+      <p>Studio hours run Tuesday through Saturday, 9am&ndash;6pm. Walk-ins are welcome when the sign says so &mdash; otherwise, a quick note ahead of time holds your chair.</p>
+      <ul class="booking-details">
+        <li><strong>Hours:</strong> Tue&ndash;Sat, 9am&ndash;6pm</li>
+        <li><strong>Location:</strong> Studio B, Charlie Bvd &amp; 12th</li>
+        <li><strong>Deposit:</strong> $20, applied to your service</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER / NAV BACK ============ -->
+  <footer class="site-footer">
+    <p>This is a scratch page built to demonstrate HTML &amp; CSS fundamentals.</p>
+    <!-- TODO: point this at your actual professional-site homepage once it's hosted -->
+    <a href="../professional/index.html" class="back-link">&larr; Back to my professional site</a>
+  </footer>
+
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.js"></script>
+</body>
+</html>
